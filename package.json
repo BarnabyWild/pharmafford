@@ -1,0 +1,40 @@
+{
+  "name": "pharmaceutical-sales-app",
+  "version": "1.0.0",
+  "description": "A fully finished app for selling pharmaceuticals",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run dev:all",
+    "dev:all": "concurrently \"bun run dev:backend\" \"bun run dev:frontend\"",
+    "dev:backend": "bun --hot src/backend/index.ts",
+    "dev:frontend": "bunx vite",
+    "build": "bun run build:backend && bun run build:frontend",
+    "build:backend": "bun build src/backend/index.ts --target=node --outdir dist/backend --external:hono",
+    "build:frontend": "bunx vite build",
+    "seed": "bun run src/backend/db/seed.ts",
+    "start": "bun dist/backend/index.ts"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.4.1",
+    "hono": "^4.6.11",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.1.1",
+    "recharts": "^2.15.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

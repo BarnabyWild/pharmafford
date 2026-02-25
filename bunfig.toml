@@ -1,0 +1,21 @@
+# Bun configuration file
+
+# Root directory
+root = "."
+
+# Public directory for static assets
+publicDir = "public"
+
+[install]
+# Use exact versions for reproducibility
+exact = true
+
+# Freeze the lockfile
+frozen = false
+
+# Auto-install peer dependencies
+auto = true
+
+[install.cache]
+# Cache configuration
+dir = ".bun-cache"

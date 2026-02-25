@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.next/
+.turbo/
+*.log
+.env
+.env.local
+.DS_Store
+bun.lockb
+
+# Database files
+db.sqlite
+db.sqlite-shm
+db.sqlite-wal
+
+# Bun cache
+.bun-cache/
